@@ -7,7 +7,7 @@ description: Create fresh sets of useful modern Japanese katakana words, validat
 
 ## Workflow
 
-1. Follow the active vault's `AGENTS.md` reading order. In the Japanese-learning vault, read the main page, progress page, current lesson, and `20 Справочники/Катакана — словарь.md`.
+1. Follow the active vault's `AGENTS.md` reading order. In the Japanese-learning vault, read the relevant sections of the main page, progress and current lesson. Check the shared, read-only `20 Справочники/Катакана — словарь.md` and the optional personal `20 Личные справочники/Катакана — мои слова.md` for duplicates. Keep learner data local.
 2. Determine the requested size; default to 20 words.
 3. Exclude:
    - every word already present in the katakana dictionary;
@@ -16,7 +16,7 @@ description: Create fresh sets of useful modern Japanese katakana words, validat
    - awkward fragments that Japanese normally use only as part of a longer compound.
 4. Choose words from mixed practical domains such as food, shopping, travel, services, objects, work, leisure, and everyday conversation. Do not organize adjacent words by semantic category; shuffle the final order.
 5. Favor contemporary, common, useful forms and maximize variety of katakana signs, including small kana, `ッ`, dakuten/handakuten, and `ー`, without sacrificing naturalness.
-6. Browse current Japanese sources before presenting a set:
+6. Check public Japanese sources using candidate words alone. Do not send profile data, previous answers or private examples. Before presenting a set:
    - confirm exact spelling on authoritative Japanese sites where possible;
    - confirm ordinary internet usage in Japanese user-written text;
    - distinguish an attested word from a genuinely natural standalone form;
@@ -32,7 +32,7 @@ description: Create fresh sets of useful modern Japanese katakana words, validat
 
 ## Vault updates
 
-- Update `20 Справочники/Катакана — словарь.md` only when the user asks to save or add the set.
+- Only when the learner asks to save a set, create or update `20 Личные справочники/Катакана — мои слова.md` and link it from the local main note. Never save a personal set to the shared dictionary, templates or examples.
 - Preserve existing entries and links.
 - Add the new set as a dated section or merge it without duplicates, according to the note's current structure.
 - Do not mark words as mastered merely because they were added.

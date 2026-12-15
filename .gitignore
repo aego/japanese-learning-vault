@@ -1,42 +1,119 @@
-# Personal learning state
-/00 Главная.md
-/01 Прогресс и следующий шаг.md
-/10 Уроки/
-/30 Практика/
-/90 Архив/
-/20 Справочники/Кандзи — изученные.md
+# Ignore all new files, including private notes and attachments.
+/*
+!/.agents/
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/build-katakana-wordset/
+/.agents/skills/build-katakana-wordset/*
+!/.agents/skills/build-katakana-wordset/agents/
+/.agents/skills/build-katakana-wordset/agents/*
+!/20 Справочники/
+/20 Справочники/*
+!/20 Справочники/assets/
+/20 Справочники/assets/*
+!/20 Справочники/assets/kanji-stroke-order/
+/20 Справочники/assets/kanji-stroke-order/*
+!/templates/
+/templates/*
+!/templates/10 Уроки/
+/templates/10 Уроки/*
+!/templates/20 Личные справочники/
+/templates/20 Личные справочники/*
+!/templates/30 Практика/
+/templates/30 Практика/*
+!/tools/
+/tools/*
+!/tools/tests/
+/tools/tests/*
 
-# Daily notes and explicitly private notes
-/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].md
-*.private.md
-/.private/
-/private/
-
-# Private attachments (for example, photos of handwritten exercises)
-/attachments/
-/Attachments/
-/Фото/
-/photos/
-
-# Local Obsidian state and Codex migration helpers
-/.obsidian/
-/.trash/
-/.codex/
-
-# Secrets and local environment files
-.env
-.env.*
-!.env.example
-
-# Temporary, backup, and generated files
-*.bak
-*.swp
-*.tmp
-*~
-__pycache__/
-*.py[cod]
-
-# Operating-system metadata
-.DS_Store
-Thumbs.db
-Desktop.ini
+# Explicit paths checked by tools/release.ps1.
+!/.agents/skills/build-katakana-wordset/SKILL.md
+!/.agents/skills/build-katakana-wordset/agents/openai.yaml
+!/.gitattributes
+!/.gitignore
+!/20 Справочники/assets/kanji-stroke-order/04e00.svg
+!/20 Справочники/assets/kanji-stroke-order/04e03.svg
+!/20 Справочники/assets/kanji-stroke-order/04e07.svg
+!/20 Справочники/assets/kanji-stroke-order/04e09.svg
+!/20 Справочники/assets/kanji-stroke-order/04e0a.svg
+!/20 Справочники/assets/kanji-stroke-order/04e0b.svg
+!/20 Справочники/assets/kanji-stroke-order/04e2d.svg
+!/20 Справочники/assets/kanji-stroke-order/04e5d.svg
+!/20 Справочники/assets/kanji-stroke-order/04e8c.svg
+!/20 Справочники/assets/kanji-stroke-order/04e94.svg
+!/20 Справочники/assets/kanji-stroke-order/04eba.svg
+!/20 Справочники/assets/kanji-stroke-order/04eca.svg
+!/20 Справочники/assets/kanji-stroke-order/04f11.svg
+!/20 Справочники/assets/kanji-stroke-order/04f55.svg
+!/20 Справочники/assets/kanji-stroke-order/05148.svg
+!/20 Справочники/assets/kanji-stroke-order/0516b.svg
+!/20 Справочники/assets/kanji-stroke-order/0516d.svg
+!/20 Справочники/assets/kanji-stroke-order/05186.svg
+!/20 Справочники/assets/kanji-stroke-order/05206.svg
+!/20 Справочники/assets/kanji-stroke-order/05341.svg
+!/20 Справочники/assets/kanji-stroke-order/05343.svg
+!/20 Справочники/assets/kanji-stroke-order/0534a.svg
+!/20 Справочники/assets/kanji-stroke-order/053f3.svg
+!/20 Справочники/assets/kanji-stroke-order/056db.svg
+!/20 Справочники/assets/kanji-stroke-order/056fd.svg
+!/20 Справочники/assets/kanji-stroke-order/0571f.svg
+!/20 Справочники/assets/kanji-stroke-order/0591c.svg
+!/20 Справочники/assets/kanji-stroke-order/05973.svg
+!/20 Справочники/assets/kanji-stroke-order/05b50.svg
+!/20 Справочники/assets/kanji-stroke-order/05c71.svg
+!/20 Справочники/assets/kanji-stroke-order/05ddd.svg
+!/20 Справочники/assets/kanji-stroke-order/05de6.svg
+!/20 Справочники/assets/kanji-stroke-order/05e74.svg
+!/20 Справочники/assets/kanji-stroke-order/065e5.svg
+!/20 Справочники/assets/kanji-stroke-order/06642.svg
+!/20 Справочники/assets/kanji-stroke-order/066dc.svg
+!/20 Справочники/assets/kanji-stroke-order/06708.svg
+!/20 Справочники/assets/kanji-stroke-order/06728.svg
+!/20 Справочники/assets/kanji-stroke-order/0672c.svg
+!/20 Справочники/assets/kanji-stroke-order/06765.svg
+!/20 Справочники/assets/kanji-stroke-order/06c34.svg
+!/20 Справочники/assets/kanji-stroke-order/0706b.svg
+!/20 Справочники/assets/kanji-stroke-order/0751f.svg
+!/20 Справочники/assets/kanji-stroke-order/07530.svg
+!/20 Справочники/assets/kanji-stroke-order/07537.svg
+!/20 Справочники/assets/kanji-stroke-order/0767e.svg
+!/20 Справочники/assets/kanji-stroke-order/079c1.svg
+!/20 Справочники/assets/kanji-stroke-order/07c73.svg
+!/20 Справочники/assets/kanji-stroke-order/0884c.svg
+!/20 Справочники/assets/kanji-stroke-order/08eca.svg
+!/20 Справочники/assets/kanji-stroke-order/09031.svg
+!/20 Справочники/assets/kanji-stroke-order/091d1.svg
+!/20 Справочники/assets/kanji-stroke-order/096e8.svg
+!/20 Справочники/Вопросительные слова.md
+!/20 Справочники/Календарь и даты.md
+!/20 Справочники/Кана и катакана.md
+!/20 Справочники/Катакана — словарь.md
+!/20 Справочники/Люди и отношения.md
+!/20 Справочники/Минуты — чтение ふん и ぷん.md
+!/20 Справочники/Транспорт и движение.md
+!/20 Справочники/Фразы общения.md
+!/20 Справочники/Числа и деньги.md
+!/AGENTS.md
+!/LICENSE
+!/LLM — инструкция по работе с хранилищем.md
+!/PUBLIC.sha256
+!/README.md
+!/katakana-useful-words.md
+!/templates/00 Главная.md.template
+!/templates/01 Прогресс и следующий шаг.md.template
+!/templates/10 Уроки/Урок 01 — Знакомство.md.template
+!/templates/20 Личные справочники/Кандзи — изученные.md.template
+!/templates/30 Практика/Грамматика — карта освоения.md.template
+!/templates/30 Практика/Журнал ошибок.md.template
+!/templates/30 Практика/Кандзи — лог упражнений.md.template
+!/templates/30 Практика/Отдельные занятия и отложенные задания.md.template
+!/tools/release.ps1
+!/tools/study-check.ps1
+!/tools/study-init.ps1
+!/tools/study-start.ps1
+!/tools/study-words.ps1
+!/tools/tests/behaviour.md
+!/tools/tests/privacy.tests.ps1
+!/tools/tests/study-check.tests.ps1
+!/tools/tests/study-words.tests.ps1
